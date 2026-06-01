@@ -111,6 +111,7 @@ git-journey/
 We welcome contributions! Here's how you can help:
 
 1. Fork the repository
+1a. Rebase to main (`git pull --rebase`)
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
 3. Commit your changes (`git commit -m 'Add some amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
