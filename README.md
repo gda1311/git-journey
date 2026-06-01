@@ -1,4 +1,4 @@
-# Git Journey
+# My Git Journey
 
 A practical project for learning and mastering Git version control through hands-on exercises and real-world scenarios.
 
